@@ -1,0 +1,3 @@
+Hola mundo, este ejercicio es para la materia de programacion
+Los archivos permiten guardar informacion muuucha informacion 
+Hoy estoy practicando lectura y escritura de archivos binarios y estoy traumada

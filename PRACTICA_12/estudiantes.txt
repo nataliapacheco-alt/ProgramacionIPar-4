@@ -1,0 +1,8 @@
+Nombre: nata
+Edad: 12
+Promedio: 69
+
+Nombre: oscar
+Edad: 39
+Promedio: 90
+

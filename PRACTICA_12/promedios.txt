@@ -1,0 +1,10 @@
+Juan 7.875
+Ana 8.25
+Luis 6.25
+Maria 9.25
+Pedro 6.25
+Sofia 9.625
+Carlos 7.75
+Lucia 8.75
+Diego 6.75
+Valeria 9.25

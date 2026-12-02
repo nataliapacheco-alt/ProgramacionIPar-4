@@ -1,0 +1,8 @@
+Cochabamba 25.0
+Sucre 22.3
+Tarija 30.5
+Potosi 12.0
+Oruro 16.5
+Trinidad 35.2
+Cobija 33.0
+Uyuni 14.5
